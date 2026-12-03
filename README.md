@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [1922-count-good-numbers](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1922-count-good-numbers) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0237-delete-node-in-a-linked-list) |
