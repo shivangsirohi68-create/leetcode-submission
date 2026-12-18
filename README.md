@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
 | [1922-count-good-numbers](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1922-count-good-numbers) |
 ## String
 |  |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
 | [1021-remove-outermost-parentheses](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Manacher
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0876-middle-of-the-linked-list) |
