@@ -106,12 +106,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0013-roman-to-integer) |
+| [0160-intersection-of-two-linked-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1781-sum-of-beauty-of-all-substrings) |
 ## Two Pointers
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0005-longest-palindromic-substring) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0234-palindrome-linked-list) |
