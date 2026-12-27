@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0069-sqrtx) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1922-count-good-numbers](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1922-count-good-numbers) |
+| [3894-traffic-signal-color](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/3894-traffic-signal-color) |
 ## Newton's Method
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3894-traffic-signal-color](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -189,4 +191,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0148-sort-list) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
