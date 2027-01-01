@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0004-median-of-two-sorted-arrays) |
+| [0051-n-queens](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0051-n-queens) |
 | [0074-search-a-2d-matrix](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0078-subsets) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0081-search-in-rotated-sorted-array-ii) |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0078-subsets) |
 | [0131-palindrome-partitioning](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0131-palindrome-partitioning) |
 ## Bit Manipulation
@@ -198,4 +200,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/3894-traffic-signal-color) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/shivangsirohi68-create/leetcode-submission/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
